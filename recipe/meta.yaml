@@ -3,7 +3,7 @@
 
 package:
   name: r-chevron
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 973ce7d778839e68c08ce4f8637b982c5c093dfd8d3804462930d77fd190b436
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
